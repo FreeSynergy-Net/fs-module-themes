@@ -14,7 +14,7 @@
 
 use std::fmt::Write as _;
 
-use fs_core_engine_contract::SceneToken;
+use fs_core_engine::SceneToken;
 use fs_operator_theme::SCENE_KEY_PREFIX;
 
 /// The owner of the settings of this module.

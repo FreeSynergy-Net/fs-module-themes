@@ -3,7 +3,7 @@
 //!
 //! Pattern: Table of cases - the files are read as text and compared with the generated catalog.
 
-use fs_core_engine_contract::SceneToken;
+use fs_core_engine::SceneToken;
 use fs_module_themes::{GROUP, OWNER, key, settings_catalog};
 use fs_operator_theme::SCENE_KEY_PREFIX;
 

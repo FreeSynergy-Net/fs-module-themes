@@ -10,6 +10,6 @@ rust-version.workspace = true
 publish = ["freesynergy"]
 
 [dependencies]
-fs-core-engine-contract = { version = "0.1.0", registry = "freesynergy" }
+fs-core-engine = { version = "0.1.0", registry = "freesynergy" }
 # The prefix of the keys: the operator that reads the settings owns it, this module declares them under it.
 fs-operator-theme = { version = "0.1.0", registry = "freesynergy" }
