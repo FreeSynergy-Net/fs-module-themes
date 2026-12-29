@@ -6,3 +6,5 @@
 4. [ ] The group is shown only while a frontend with `3d-scene` is installed, else one line says why; an AI may only propose a change as a draft (ruling 13125 nos. 6).
 5. [ ] The kinds `stylesheet` (sheet head: fields and parts `word_written`, built through `Stylesheet::new`) and `theme` (name + stylesheet, no stored engine profile; `check_theme` per engine at load); the module REPLACES `fs-theme-base`.
 6. [ ] Package pieces: `commands.toml`, `samples.toml`, `metainfo.xml`, release caller; the live path (a settings event merges again in `fs-operator-theme` and redraws, no restart).
+7. [ ] Lock rule (answer of C7, 29.12.): the check job `core-family` runs only for repos named `fs-core-`, `fs-engine-`, `fs-object-`; `fs-module-themes` is not one of them, so the library gate holds and no `Cargo.lock` is committed. If the repo is ever renamed into one of those prefixes, it needs a lock or an entry in `lock_pending` of the tool data.
+
