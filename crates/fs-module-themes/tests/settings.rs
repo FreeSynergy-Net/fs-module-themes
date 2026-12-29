@@ -5,6 +5,7 @@
 
 use fs_core_engine_contract::SceneToken;
 use fs_module_themes::{GROUP, OWNER, key, settings_catalog};
+use fs_operator_theme::SCENE_KEY_PREFIX;
 
 const CATALOG: &str = include_str!("../../../catalog/settings.toml");
 const EN: &str = include_str!("../../../texts/en.mf2");
@@ -45,4 +46,9 @@ fn every_key_has_a_label_and_an_about_line_in_both_languages() {
             }
         }
     }
+}
+
+#[test]
+fn the_keys_start_with_the_prefix_the_operator_reads() {
+    assert_eq!(SCENE_KEY_PREFIX, format!("{OWNER}.{GROUP}."));
 }

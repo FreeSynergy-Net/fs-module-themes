@@ -15,6 +15,7 @@
 use std::fmt::Write as _;
 
 use fs_core_engine_contract::SceneToken;
+use fs_operator_theme::SCENE_KEY_PREFIX;
 
 /// The owner of the settings of this module.
 pub const OWNER: &str = "module.themes";
@@ -26,7 +27,7 @@ pub const VALUE_MAX_LENGTH: usize = 16;
 /// The key of the setting of a scene token.
 #[must_use]
 pub fn key(token: SceneToken) -> String {
-    format!("{OWNER}.{GROUP}.{}", token.word())
+    format!("{SCENE_KEY_PREFIX}{}", token.word())
 }
 
 /// The text of `catalog/settings.toml`, generated from [`SceneToken::ALL`].
