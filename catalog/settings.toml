@@ -1,0 +1,85 @@
+version = "0.1"
+
+[[setting]]
+owner = "module.themes"
+key = "module.themes.3d.background"
+schema = { type = "string", default = "", maxLength = 16 }
+group = "3d"
+
+[[setting]]
+owner = "module.themes"
+key = "module.themes.3d.ambient"
+schema = { type = "string", default = "", maxLength = 16 }
+group = "3d"
+
+[[setting]]
+owner = "module.themes"
+key = "module.themes.3d.light-colour"
+schema = { type = "string", default = "", maxLength = 16 }
+group = "3d"
+
+[[setting]]
+owner = "module.themes"
+key = "module.themes.3d.light-intensity"
+schema = { type = "string", default = "", maxLength = 16 }
+group = "3d"
+
+[[setting]]
+owner = "module.themes"
+key = "module.themes.3d.light-yaw"
+schema = { type = "string", default = "", maxLength = 16 }
+group = "3d"
+
+[[setting]]
+owner = "module.themes"
+key = "module.themes.3d.light-pitch"
+schema = { type = "string", default = "", maxLength = 16 }
+group = "3d"
+
+[[setting]]
+owner = "module.themes"
+key = "module.themes.3d.camera-fov"
+schema = { type = "string", default = "", maxLength = 16 }
+group = "3d"
+
+[[setting]]
+owner = "module.themes"
+key = "module.themes.3d.camera-distance"
+schema = { type = "string", default = "", maxLength = 16 }
+group = "3d"
+
+[[setting]]
+owner = "module.themes"
+key = "module.themes.3d.fog-colour"
+schema = { type = "string", default = "", maxLength = 16 }
+group = "3d"
+
+[[setting]]
+owner = "module.themes"
+key = "module.themes.3d.fog-density"
+schema = { type = "string", default = "", maxLength = 16 }
+group = "3d"
+
+[[setting]]
+owner = "module.themes"
+key = "module.themes.3d.material-base"
+schema = { type = "string", default = "", maxLength = 16 }
+group = "3d"
+
+[[setting]]
+owner = "module.themes"
+key = "module.themes.3d.material-roughness"
+schema = { type = "string", default = "", maxLength = 16 }
+group = "3d"
+
+[[setting]]
+owner = "module.themes"
+key = "module.themes.3d.material-metallic"
+schema = { type = "string", default = "", maxLength = 16 }
+group = "3d"
+
+[[setting]]
+owner = "module.themes"
+key = "module.themes.3d.post-effect"
+schema = { type = "string", default = "", maxLength = 16 }
+group = "3d"

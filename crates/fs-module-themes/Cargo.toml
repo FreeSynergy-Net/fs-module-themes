@@ -1,0 +1,13 @@
+[package]
+name = "fs-module-themes"
+description = "FreeSynergy module that stores themes: first head, the settings group 3d (the look of a 3D scene as person and device settings), generated from the scene tokens of the engine contract"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+publish = ["freesynergy"]
+
+[dependencies]
+fs-core-engine-contract = { version = "0.1.0", registry = "freesynergy" }
